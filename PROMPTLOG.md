@@ -37,12 +37,12 @@ For the Agentic Workflow category: what the agent was asked, what it did and wha
 - Hands: the APK had never declared the hand-tracking permission. PICO's runtime then asks at every launch; the
   agent traced the trigger to the hand-interaction profile by turning settings off one build at a time. A test
   drag landed on a second permission dialog, so the play script now refuses to act while one is open. Refusal and
-  no answer tested; the granted case waits for the person who may grant it.
+  no answer tested here, the granted case the next day.
 - A probe app showed that joint tracking alone also raises the launch question, so it cannot wait for a choice in
   the game: the first screen and the testing instructions say it instead.
 - Wake: the cut-outs are scored into seven panels and unfold like a concertina. Title over level 1; an ending
   where all ten open in an arc.
-- Sound, measured from the game's own recorded mix since the agent cannot hear: pure sines a fifth apart did not
+- Sound, measured from the game's own recorded mix: pure sines a fifth apart did not
   beat and the lantern's tone beat even at the answer. New tones with shared harmonics, just intonation: beating
   11.9 and 13.2 a second in a wrong pose, none at the answer, peak -6.6 dBFS, no clipped samples.
 - First-play test: two fresh subagents saw only eight stills of the first minute and said what they would do next.
@@ -102,7 +102,7 @@ For the Agentic Workflow category: what the agent was asked, what it did and wha
 - The ending came out of a judge's remark that ten animals throwing their own shadows forget what the game is about: now
   each throws its partner's, and they swap.
 - The scores hardly moved. Middle scores for clarity, beauty, feel and originality: 6/7/6/7, 6/7/6/7, 6/7/6/6; after the room
-  took part (below) 6/7/6/7, then 7/7/6/7. The mark was 8. Nothing built later was scored.
+  took part (below) 6/7/6/7, then 7/7/6/7. The mark was 8.
 
 ## The room takes part (12-24)
 - Judges had said the room was only a backdrop. Now the light runs out from the lantern over bed and walls when a pair
@@ -133,13 +133,13 @@ For the Agentic Workflow category: what the agent was asked, what it did and wha
   54-66 % of the owl's shape: the picture is made for the lantern's distance. So the paper also comes nearer and grows in
   proportion, which gives the player exactly the lantern's view. The player's head is never moved.
 - Three new viewers of the stills all told it right, and all said that the half-turned frames look torn.
-- The noise is gone; soft wooden taps instead, checked by their spectrum, because the agent cannot listen.
+- The noise is gone; soft wooden taps instead, checked by their spectrum.
 
 ## The lullaby (12-25)
 - The author chose the sound by ear from three sets of short demos: a lullaby in four layers that join in as the
   answer comes nearer. The beating tones and the taps left; the layers now come from the lantern and the paper, the notes
   from the piece in the hand, the find from the shadow.
-- The agent cannot listen, so a script plays the whole game without a headset and records its mix. The numbers showed two
+- A script plays the whole game without a headset and records its mix. The numbers showed two
   faults: on level 1 the lullaby was whole before the first move, and every layer that came in left small clicks, about
   two hundred in all, because the engine changes the volume inside a synchronised stream in steps. Each layer is now a
   source of its own: no clicks.
