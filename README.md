@@ -6,14 +6,17 @@ One heap of paper, two animals. You see an elephant. The lantern sees an owl. Ma
 
 A shadow theatre for one, for the PICO Emulator: five levels, ten animals, a few minutes. Play with a controller, with your hands, or with only your head and a click.
 
+- **Film (2:20):** https://youtu.be/nZHFWW0aTzY
 - **Download:** [twofold-1.1.0.apk](https://github.com/Fuze5k/twofold/releases/tag/v1.1.0), 88 MB
 - **How to install and play:** [TESTING.md](TESTING.md)
 - **How Claude Code made it, mistakes included:** [PROMPTLOG.md](PROMPTLOG.md)
 
 | | |
 |---|---|
-| ![Turning the paper](pictures/2-turn-the-paper.jpg) | ![Leaning to the left](pictures/3-lean.jpg) |
-| ![Two halves](pictures/4-two-halves.jpg) | ![The ending](pictures/5-parade.jpg) |
+| ![The same paper, seen from the lantern, is an owl](pictures/2-the-same-paper-is-an-owl.jpg) | ![Turning the paper: a swan, and a whale as its shadow](pictures/3-turn-the-paper.jpg) |
+| ![A butterfly whose shadow is a fish](pictures/4-butterfly-and-fish.jpg) | ![The cat leaves the cloth](pictures/5-the-cat-leaves-the-cloth.jpg) |
+
+![The ending: ten shadows walk round the room](pictures/6-parade.jpg)
 
 ## Good to know
 
